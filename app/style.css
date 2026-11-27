@@ -1,0 +1,161 @@
+/* DompetKeluarga — hijau zamrud + amber, kertas krem, kartu putih. */
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #f6f3ea;
+  color: #1e293b;
+  line-height: 1.5;
+}
+header {
+  background: #0f766e;
+  color: #fff;
+  padding: 18px 20px 14px;
+}
+header .brand { font-size: 26px; font-weight: 800; letter-spacing: -0.5px; }
+header .brand span { color: #fbbf24; }
+header p { margin: 4px 0 0; color: #ccfbf1; font-size: 14px; }
+nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px;
+  background: #115e59;
+  padding: 0 12px;
+}
+nav a {
+  color: #ccfbf1;
+  text-decoration: none;
+  padding: 10px 14px;
+  font-weight: 600;
+  font-size: 15px;
+  border-bottom: 3px solid transparent;
+}
+nav a:hover { color: #fff; }
+nav a.active { color: #fff; border-bottom-color: #fbbf24; }
+main { max-width: 1020px; margin: 0 auto; padding: 20px 16px 40px; }
+.hero h1 { margin: 0 0 6px; font-size: 30px; color: #0f172a; }
+.hero p { margin: 0 0 18px; color: #475569; max-width: 720px; }
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 12px;
+  margin-bottom: 18px;
+}
+.card {
+  background: #fff;
+  border: 1px solid #e7e5d8;
+  border-radius: 12px;
+  padding: 14px 16px;
+}
+.card .k { display: block; font-size: 13px; color: #64748b; font-weight: 600; }
+.card strong { display: block; font-size: 22px; margin: 4px 0; color: #0f172a; }
+.card .s { font-size: 13px; color: #64748b; }
+.card.good { background: #ecfdf5; border-color: #6ee7b7; }
+.panel {
+  background: #fff;
+  border: 1px solid #e7e5d8;
+  border-radius: 12px;
+  padding: 18px 20px;
+  margin-bottom: 18px;
+}
+.panel h2 { margin: 0 0 10px; font-size: 19px; color: #0f172a; }
+.panel .big { font-size: 24px; font-weight: 800; margin: 4px 0 10px; }
+.panel .big span { font-size: 15px; font-weight: 400; color: #64748b; }
+.grid2 { display: grid; grid-template-columns: 1.6fr 1fr; gap: 18px; margin-bottom: 18px; }
+.grid2 .panel { margin-bottom: 0; }
+canvas { max-width: 100%; height: auto; }
+.note { font-size: 13px; color: #64748b; }
+.bar { background: #e2e8f0; border-radius: 6px; height: 12px; overflow: hidden; }
+.bar-fill { height: 100%; border-radius: 6px; }
+.catrow { margin-bottom: 14px; }
+.catname { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 5px; }
+.catname span { font-weight: 400; color: #475569; font-size: 14px; }
+.catpct { font-size: 13px; color: #64748b; margin-top: 4px; }
+.over { color: #b91c1c; font-size: 13px; font-weight: 700; }
+.legend { list-style: none; padding: 0; margin: 10px 0 0; font-size: 14px; }
+.legend li { margin-bottom: 4px; }
+.dot { display: inline-block; width: 11px; height: 11px; border-radius: 50%; margin-right: 6px; }
+.exp { list-style: none; padding: 0; margin: 0; }
+.exp li {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 0;
+  border-bottom: 1px solid #f1f5f9;
+}
+.exp li:last-child { border-bottom: 0; }
+.exp em { font-style: normal; color: #64748b; font-size: 13px; }
+.exp .amt { white-space: nowrap; }
+.btn {
+  display: inline-block;
+  background: #0f766e;
+  color: #fff;
+  padding: 8px 14px;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 600;
+}
+.btn:hover { background: #115e59; }
+.form {
+  display: grid;
+  grid-template-columns: 2fr 1fr 1fr 1fr auto;
+  gap: 10px;
+  align-items: end;
+}
+.form label { font-size: 13px; font-weight: 600; color: #475569; }
+.form input, .form select {
+  display: block;
+  width: 100%;
+  margin-top: 4px;
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+  background: #fff;
+}
+.form button {
+  padding: 10px 16px;
+  border: 0;
+  border-radius: 8px;
+  background: #b45309;
+  color: #fff;
+  font-weight: 700;
+  font-size: 15px;
+  cursor: pointer;
+}
+.filters { display: flex; gap: 10px; margin-bottom: 8px; }
+.filters input, .filters select {
+  padding: 9px 10px;
+  border: 1px solid #cbd5e1;
+  border-radius: 8px;
+  font-size: 15px;
+}
+.filters input { flex: 1; }
+.del {
+  background: #fff;
+  border: 1px solid #fecaca;
+  color: #b91c1c;
+  border-radius: 6px;
+  padding: 3px 8px;
+  font-size: 13px;
+  cursor: pointer;
+  margin-left: 8px;
+}
+.tips { list-style: none; padding: 0; margin: 0; }
+.tips li { padding: 12px 0; border-bottom: 1px solid #f1f5f9; }
+.tips li:last-child { border-bottom: 0; }
+footer {
+  max-width: 1020px;
+  margin: 0 auto;
+  padding: 0 16px 30px;
+  color: #64748b;
+  font-size: 13px;
+}
+@media (max-width: 760px) {
+  .cards { grid-template-columns: repeat(2, 1fr); }
+  .grid2 { grid-template-columns: 1fr; }
+  .form { grid-template-columns: 1fr 1fr; }
+  .form button { grid-column: 1 / -1; }
+  .hero h1 { font-size: 24px; }
+  .filters { flex-direction: column; }
+}
